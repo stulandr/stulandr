@@ -1,2 +1,4 @@
-title: The home of Stulandr
-   theme: minima
+title: Stulandr
+description: the home of stulandr.
+show_downloads: false
+theme: jekyll-theme-slate
